@@ -34,3 +34,19 @@ The concept of removing duplication is an important aspect of any software desig
 ### Repeat
 
 Starting with another new test, the cycle is then repeated to push forward the functionality. The size of the steps should always be small, with as few as 1 to 10 edits between each test run. If new code does not rapidly satisfy a new test, or other tests fail unexpectedly, the programmer should undo or revert in preference to excessive debugging. Continuous integration helps by providing revertible checkpoints. When using external libraries it is important not to make increments that are so small as to be effectively merely testing the library itself,[3] unless there is some reason to believe that the library is buggy or is not sufficiently feature-complete to serve all the needs of the main program being written.
+
+## Practices to avoid, or "anti-patterns"
+
+* Do not have test cases depend on system state manipulated from previously executed test cases.
+* Avoid dependencies between test cases. A test suite where test cases are dependent upon each other is brittle and complex. Execution order should to be specifiable and/or constant. Basic refactoring of the initial test cases or structure of the UUT causes a spiral of increasingly pervasive impacts in associated tests.
+* Do not write interdependent tests. Interdependent tests can cause cascading false negatives. A failure in an early test case breaks a later test case even if no actual fault exists in the UUT, increasing defect analysis and debug efforts.
+* Do not test precise execution behavior timing or performance.
+* Do not try to build “all-knowing oracles.” An oracle that inspects more than necessary is more expensive and brittle over time than it needs to be. This very common error is dangerous because it causes a subtle but pervasive time sink across the complex project. 
+* Do not test implementation details.
+* Avoid slow running tests.
+
+## Tools used
+
+Here the tools...
+* http://docs.seleniumhq.org/ ?
+* http://lettuce.it/ ?
