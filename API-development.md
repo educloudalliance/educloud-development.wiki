@@ -10,3 +10,20 @@ Some reasons you might want to use REST framework:
 * Customizable all the way down - just use regular function-based views if you don't need the more powerful features.
 * Extensive documentation, and great community support.
 * Used and trusted by large companies such as Mozilla and Eventbrite.
+
+## Requirements
+
+REST framework requires the following:
+* Python (2.6.5+, 2.7, 3.2, 3.3)
+* Django (1.3, 1.4, 1.5, 1.6)
+
+The following packages are optional:
+* Markdown (2.1.0+) - Markdown support for the browsable API.
+* PyYAML (3.10+) - YAML content-type support.
+* defusedxml (0.3+) - XML content-type support.
+* django-filter (0.5.4+) - Filtering support.
+* django-oauth-plus (2.0+) and oauth2 (1.5.211+) - OAuth 1.0a support.
+* django-oauth2-provider (0.2.3+) - OAuth 2.0 support.
+* django-guardian (1.1.1+) - Object level permissions support.
+
+Note: The oauth2 Python package is badly misnamed, and actually provides OAuth 1.0a support. Also note that packages required for both OAuth 1.0a, and OAuth 2.0 are not yet Python 3 compatible.
