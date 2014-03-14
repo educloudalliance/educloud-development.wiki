@@ -1,4 +1,4 @@
-## Two routes 
+### Two routes 
 We have two routes for reporting bugs. You can use either one you like. First is traditional Github issue tracker and second is Pilviväylä's own QA service (kysy.pilvivayla.fi). The first one is well-known among developers and most of them are familiar with it. However, not all are developers but might face some bugs and need an optional tool to report bugs (and feature requests). 
 
 ***
