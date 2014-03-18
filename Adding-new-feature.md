@@ -28,18 +28,16 @@ In the final phase, code is added to given production state service. This is don
 
 ## Github Feature workflow
 
-We use feature workflow for development: [https://www.atlassian.com/git/workflows#!workflow-feature-branch]
+We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feature-branch) for development:
 
-Steps:
-
-1. Start a feature branch: 'git checkout -b my-new-cool-feature master'
+1. Start a feature branch: `git checkout -b my-new-cool-feature master`
 2. Develop, add files, make commits
-3. Push the feature to central repo: 'git push -u origin my-new-cool-feature'
-..* CI(Jenkins) runs tests against dev-branch
-..* Jenkins informs the developer about success/failure, email? TBD
-..* 'git push' works now for extra commits for the feature if needs fixing
+3. Push the feature to central repo: `git push -u origin my-new-cool-feature`
+  * `git push` works now for extra commits for the feature if needs fixing
 4. Make **pull request** in Github to propose new feature
+  * CI(Jenkins) triggers tests against **devel** branch
+  * Jenkins informs the lead and feature developer about success/failure, email? TBD
 5. Team discussion about the new feature
 6. Changes and code cleanup if needed
-..* 'git push' the code cleanup
-..* If success, Jenkins merges the new feature to master, else inform the lead developer about the failure
+  * `git push` the code cleanup
+  * Lead developer merges the feature manually to **master** (production)
