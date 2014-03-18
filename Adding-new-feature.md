@@ -40,4 +40,4 @@ We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feat
 5. Team discussion about the new feature
 6. Changes and code cleanup if needed
   * `git push` the code cleanup
-  * Lead developer merges the feature manually to **master** (production)
+  * Lead developer accepts the pull request and merges the feature manually to **master** (production)
