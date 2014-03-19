@@ -12,3 +12,7 @@ dog | ||
 foo | foo  | foo
 bar | bar  | bar
 baz | baz  | baz
+
+## Questions or need help?
+
+Check out our Talk to us page for different ways of getting in touch.
