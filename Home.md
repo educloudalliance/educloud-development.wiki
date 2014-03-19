@@ -5,8 +5,8 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Quick navigation
 
-About Pilviväylä | Project & Community & Consortium | Setup Guide | Technical Documentation
------------------|-----------------------|-------------|------------------------
+About Pilviväylä | Project & Community | Setup Guide | Technical Documentation
+-----------------|---------------------|-------------|------------------------
 foo | foo  | foo
 bar | bar  | bar
 baz | baz  | baz
