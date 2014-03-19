@@ -40,6 +40,5 @@ We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feat
 5. Team discussion about the new feature
 6. Changes and code cleanup if needed
   * `git push` the code cleanup
-  * Lead developer accepts the pull request and merges the feature manually to **master** (production)
-7. Lead developer pulls the latest version from Github to server.
-  * should be triggered and done with Jenkins TBD
+  * Lead developer accepts the pull request and merges the feature manually to **devel**
+7. Merging **devel** to **master** is done daily by Jenkins if **devel** branch passes tests.
