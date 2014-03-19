@@ -35,9 +35,11 @@ We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feat
 3. Push the feature to central repo: `git push -u origin my-new-cool-feature`
   * `git push` works now for extra commits for the feature if needs fixing
 4. Make **pull request** in Github to propose new feature
-  * CI(Jenkins) triggers tests against **devel** branch
+  * CI(Jenkins) triggers tests against **devel** branch TBD
   * Jenkins informs the lead and feature developer about success/failure, email? TBD
 5. Team discussion about the new feature
 6. Changes and code cleanup if needed
   * `git push` the code cleanup
   * Lead developer accepts the pull request and merges the feature manually to **master** (production)
+7. Lead developer pulls the latest version from Github to server.
+  * should be triggered and done with Jenkins TBD
