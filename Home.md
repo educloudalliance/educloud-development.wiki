@@ -3,7 +3,7 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Quick navigation
 
-dog | ||
+About Pilviväylä | Project & Community | Setup Guide | Technical Documentation
 ----|------|----
 foo | foo  | foo
 bar | bar  | bar
