@@ -2,26 +2,26 @@ On this page you will find EduCloud service described as layers.
 
 # API layer
 
-## API management
+## EduCloud API management
 * WSO2 open source ratkaisu. http://wso2.com/platforms/api-management-platform/
 * API:en hallinta.
 * Oma virtuaalipalvelin
 * api.pilvivayla.fi
 
-## Portal API
+## EduCloud Portal API
 * Portaalin RESTful API, jonka kautta
 * saa tietoja projekteista, jäsenistä, uutisista yms.
 * Datan lisenssi Avoimen datan lisenssi.
 * api.portal.pilvivayla.fi
 
-## QA API
+## EduCloud Kysy API
 * QA alustan RESTful API, jonka kautta
 * saa tietoa kysytyistä kysyksistä ja niiden vastauksista.
 * Toteutus samaan tyyliin (mutta pythonilla) kuin http://avoindata.net/dashboard/api/v1/
 * Datan lisenssi Avoimen datan lisenssi.
 * api.qa.pilvivayla.fi
 
-## Basaar API
+## EduCloud Basaar API
 * RESTful API jonka avulla
 * voi rakentaa sovelluksia kaupan päälle
 * lisätä, poistaa ja muokata myytäviä sovelluksia ja palveluita.
@@ -31,14 +31,14 @@ On this page you will find EduCloud service described as layers.
 
 # Service layer
 
-## Pilviväylä Portal
+## EduCloud Portal
 * Portaali on kokoava palvelu, joka sisältää lisäksi projektinhallintaan tarkoitettuja työkaluja. 
 * Pohjalla Open Atrium, joka on Drupal distribuutio. https://drupal.org/project/openatrium
 * Oma virtuaalipalvelin
 * Domain: pilvivayla.fi
 * API samassa palvelimessa
 
-## Pilviväylä QA - kysy 
+## EduCloud Kysy 
 * Kysymys-vastaus palvelu. 
 * Based on http://www.question2answer.org/
 * Integroidaan Portal osaan QA palvelun API:n kautta.
