@@ -5,34 +5,28 @@
 * Oma virtuaalipalvelin
 * api.pilvivayla.fi
 
-Portal API
+## Portal API
+* Portaalin RESTful API, jonka kautta
+* saa tietoja projekteista, jäsenistä, uutisista yms.
+* Datan lisenssi Avoimen datan lisenssi.
+* api.portal.pilvivayla.fi
 
-Portaalin RESTful API, jonka kautta
+## QA API
+* QA alustan RESTful API, jonka kautta
+* saa tietoa kysytyistä kysyksistä ja niiden vastauksista.
+* Toteutus samaan tyyliin (mutta pythonilla) kuin http://avoindata.net/dashboard/api/v1/
+* Datan lisenssi Avoimen datan lisenssi.
+* api.qa.pilvivayla.fi
 
-    saa tietoja projekteista, jäsenistä, uutisista yms.
-    Datan lisenssi Avoimen datan lisenssi.
-        api.portal.pilvivayla.fi
+## Basaar API
+* RESTful API jonka avulla
+* voi rakentaa sovelluksia kaupan päälle
+* lisätä, poistaa ja muokata myytäviä sovelluksia ja palveluita.
+* kysyä tilastoja ja käyttäjätietoja
+* Datan lisenssi Avoimen datan lisenssi.
+* api.store.pilvivayla.fi
 
-QA API
-
-QA alustan RESTful API, jonka kautta
-
-    saa tietoa kysytyistä kysyksistä ja niiden vastauksista.
-    Toteutus samaan tyyliin kuin http://avoindata.net/dashboard/api/v1/
-    Datan lisenssi Avoimen datan lisenssi.
-        api.qa.pilvivayla.fi
-
-App Store API
-
-RESTful API jonka avulla
-
-    voi rakentaa sovelluksia kaupan päälle
-    lisätä, poistaa ja muokata myytäviä sovelluksia ja palveluita.
-    kysyä tilastoja ja käyttäjätietoja
-    Datan lisenssi Avoimen datan lisenssi.
-        api.store.pilvivayla.fi
-
-Service layer
+# Service layer
 Pilviväylä Portal
 
 Portaali on kokoava palvelu, joka sisältää lisäksi projektinhallintaan tarkoitettuja työkaluja. Näillä näkymin valitsemme pohjaksi Open Atriumin, joka on Drupal distribuutio. https://drupal.org/project/openatrium
