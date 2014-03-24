@@ -8,5 +8,6 @@ Public and private sector enterprises and institutions can connect their informa
 
 ### Links to material
 
-* X-Road overview
+* X-Road overview 
+* [X-Road regulations](https://speakerdeck.com/pilvivayla/x-road-regulations)
 * [Palveluväylä kehitysympäristö (Finnish only)](http://palveluvayla.fi)
