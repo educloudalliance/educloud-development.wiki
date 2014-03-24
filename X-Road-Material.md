@@ -8,6 +8,7 @@ Public and private sector enterprises and institutions can connect their informa
 
 ### Links to material
 
+* [Data Exchange Layer X-Road](https://www.ria.ee/x-road/)
 * [X-Road overview ](https://speakerdeck.com/pilvivayla/x-road-overview)
 * [X-Road regulations](https://speakerdeck.com/pilvivayla/x-road-regulations)
 * [Palveluväylä kehitysympäristö (Finnish only)](http://palveluvayla.fi)
