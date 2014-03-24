@@ -1,4 +1,7 @@
+On this page you will find EduCloud service described as layers.
+
 # API layer
+
 ## API management
 * WSO2 open source ratkaisu. http://wso2.com/platforms/api-management-platform/
 * API:en hallinta.
@@ -27,34 +30,32 @@
 * api.store.pilvivayla.fi
 
 # Service layer
-Pilviväylä Portal
 
-Portaali on kokoava palvelu, joka sisältää lisäksi projektinhallintaan tarkoitettuja työkaluja. Näillä näkymin valitsemme pohjaksi Open Atriumin, joka on Drupal distribuutio. https://drupal.org/project/openatrium
+## Pilviväylä Portal
+* Portaali on kokoava palvelu, joka sisältää lisäksi projektinhallintaan tarkoitettuja työkaluja. 
+* Pohjalla Open Atrium, joka on Drupal distribuutio. https://drupal.org/project/openatrium
+* Oma virtuaalipalvelin
+* Domain: pilvivayla.fi
+* API samassa palvelimessa
 
-    Oma virtuaalipalvelin
-        pilvivayla.fi
-        API samassa palvelimessa?
+## Pilviväylä QA - kysy 
+* Kysymys-vastaus palvelu. 
+* Based on http://www.question2answer.org/
+* Integroidaan Portal osaan QA palvelun API:n kautta.
+* Toimii myös itsenäisenä palveluna.
+* Oma virtuaalipalvelin
+* Domain: kysy.pilvivayla.fi
+* API samassa palvelimessa
 
-Pilviväylä QA
+## EduCloud Basaar
+* Palveluiden myynti ja osto paikka verkossa.
+* Platform not selected yet
+* Toimii myös itsenäisenä palveluna.
+* Oma virtuaalipalvelin
+* Domain: basaar.pilvivayla.fi and store.pilvivayla.fi
+* API samassa palvelimessa
 
-Kysymys-vastaus palvelu. http://www.question2answer.org/
-
-    Integroidaan Portal osaan QA palvelun API:n kautta.
-    Toimii myös itsenäisenä palveluna.
-    Oma virtuaalipalvelin
-        kysy.pilvivayla.fi
-        API samassa palvelimessa?
-
-Pilviväylä App Store
-
-Palveluiden myynti ja osto paikka verkossa.
-
-    Drupal verkkokauppasovellus.
-    Toimii myös itsenäisenä palveluna.
-    Oma virtuaalipalvelin
-        store.pilvivayla.fi
-        API samassa palvelimessa?
-
-Database layer
-
-Eri palvelut käyttää samaa tietokantapalvelinta.
+# Database layer
+* All services use same database server
+* Own virtual server
+* Domain: no publicly accessible domain name
