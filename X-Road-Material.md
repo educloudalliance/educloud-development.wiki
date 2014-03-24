@@ -6,5 +6,7 @@ The X-Road is not only a technical solution — pursuant to the Public Informati
 
 Public and private sector enterprises and institutions can connect their information system with the X-Road. This enables them to use X-Road services in their own electronic environment or offer their e-services via the X-Road. Joining the X-Road enables institutions to save resources, since the data exchange layer already exists. This makes data exchange more effective both inside the state institutions as well as regarding the communication between a citizen and the state.
 
+### Links to material
+
 * X-Road overview
 * [Palveluväylä kehitysympäristö (Finnish only)](http://palveluvayla.fi)
