@@ -30,7 +30,7 @@ In the final phase, code is added to given production state service. This is don
 
 We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feature-branch) for development (All in command line)
 
-1. Clone repository `clone <git url>` for example `clone https://github.com/koulutuksenpilvivayla/pilvivayla-api-manager.git`
+1. Clone repository `git clone <git url>` for example `git clone git@github.com:koulutuksenpilvivayla/pilvivayla-api-manager.git`
 2. Go inside the repository folder
 3. Get devel branch `git checkout --track origin/devel`
   * git prints: *Branch devel set up to track remote branch devel from origin.  Switched to a new branch 'devel'*
