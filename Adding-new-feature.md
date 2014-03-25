@@ -33,7 +33,7 @@ We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feat
 1. Clone repository `clone <git url>` for example `clone https://github.com/koulutuksenpilvivayla/pilvivayla-api-manager.git`
 2. Go inside the repository folder
 3. Get devel branch `git checkout --track origin/devel`
-  * git prints: ***Branch devel set up to track remote branch devel from origin.  Switched to a new branch 'devel'***
+  * git prints: *Branch devel set up to track remote branch devel from origin.  Switched to a new branch 'devel'*
 4. Start a feature branch: `git checkout -b my-new-cool-feature devel`
 5. Develop, add files, make commits
 6. Push the feature to central repo: `git push -u origin my-new-cool-feature`
