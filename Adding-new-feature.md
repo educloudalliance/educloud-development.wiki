@@ -30,18 +30,19 @@ In the final phase, code is added to given production state service. This is don
 
 We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feature-branch) for development (All in command line)
 
-* Clone repository `clone <git url>` for example `clone https://github.com/koulutuksenpilvivayla/pilvivayla-api-manager.git`
-* Go inside the repository folder
-* Get devel branch `git checkout --track origin/devel`
-1. Start a feature branch: `git checkout -b my-new-cool-feature devel`
-2. Develop, add files, make commits
-3. Push the feature to central repo: `git push -u origin my-new-cool-feature`
+1. Clone repository `clone <git url>` for example `clone https://github.com/koulutuksenpilvivayla/pilvivayla-api-manager.git`
+2. Go inside the repository folder
+3. Get devel branch `git checkout --track origin/devel`
+  * git prints: Branch devel set up to track remote branch devel from origin.  Switched to a new branch 'devel'
+4. Start a feature branch: `git checkout -b my-new-cool-feature devel`
+5. Develop, add files, make commits
+6. Push the feature to central repo: `git push -u origin my-new-cool-feature`
   * `git push` works now for extra commits for the feature if needs fixing
-4. Make **pull request** in Github to propose new feature
+7. Make **pull request** in Github to propose new feature
   * CI(Jenkins) triggers tests against **devel** branch TBD
   * Jenkins informs the lead and feature developer about success/failure, email? TBD
-5. Team discussion about the new feature
-6. Changes and code cleanup if needed
+8. Team discussion about the new feature
+9. Changes and code cleanup if needed
   * `git push` the code cleanup
   * Lead developer accepts the pull request and merges the feature manually to **devel**
-7. Merging **devel** to **master** is done daily by Jenkins if **devel** branch passes tests.
+10. Merging **devel** to **master** is done daily by Jenkins if **devel** branch passes tests.
