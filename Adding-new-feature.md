@@ -36,6 +36,8 @@ We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feat
   * git prints: *Branch devel set up to track remote branch devel from origin.  Switched to a new branch 'devel'*
 4. Start a feature branch: `git checkout -b my-new-cool-feature devel`
 5. Develop, add files, make commits
+ * Add the files for commit, for example `git add -A` (add all changed files)
+ * Then write a note about what your commit is about, for example `git commit -m "Translated a few lines"`
 6. Push the feature to central repo: `git push -u origin my-new-cool-feature`
   * `git push` works now for extra commits for the feature if needs fixing
 7. Make **pull request** in Github to propose new feature
