@@ -1,4 +1,4 @@
-This page describes the process how new features are added to production state services.
+This page describes the process how new features are added to production state services. The below is theoretical description of the process which is good if you are presenting this in a conference or for "dummies". If you are a developer and need understand the real process, see below for section "Github Feature workflow"
 
 ![https://github.com/koulutuksenpilvivayla/pilvivayla-development/blob/master/images/adding-new-feature2.png?raw=true](https://github.com/koulutuksenpilvivayla/pilvivayla-development/blob/master/images/adding-new-feature2.png?raw=true)
 
