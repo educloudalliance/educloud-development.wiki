@@ -29,7 +29,7 @@ In the final phase, code is added to given production state service. This is don
 ## Github Feature workflow
 
 We use [feature workflow](https://www.atlassian.com/git/workflows#!workflow-feature-branch) for development:
-
+* Clone repository
 1. Start a feature branch: `git checkout -b my-new-cool-feature devel`
 2. Develop, add files, make commits
 3. Push the feature to central repo: `git push -u origin my-new-cool-feature`
