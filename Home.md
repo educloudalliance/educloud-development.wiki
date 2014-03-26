@@ -1,7 +1,8 @@
 # Welcome to the pilvivayla-development wiki! 
-This wiki is the main source of documentation for developers working with (or contributing to) the Pilviväylä project. If this is your first time hearing about Pilviväylä, we recommend starting with the Pilviväylä website. 
 
-![Logo](https://github.com/koulutuksenpilvivayla/pilvivayla-development/blob/master/images/pilvivayla-logo.png?raw=true)
+<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
+
+This wiki is the main source of documentation for developers working with (or contributing to) the Pilviväylä project. If this is your first time hearing about Pilviväylä, we recommend starting with the Pilviväylä website. 
 
 ## Quick navigation
 
