@@ -8,7 +8,7 @@ This wiki is the main source of documentation for developers working with (or co
 
 About Pilviväylä | Project & Community | Setup Guide | Technical Documentation
 -----------------|---------------------|-------------|------------------------
-![Info](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Info3.png) | ![Community](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/User%20Accounts3.png)  | foo | ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Guide3.png) |
+![Info](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Info3.png) | ![Community](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/User%20Accounts3.png)  | ![Guide](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Control%20Panel%20alt2.png) | ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Guide3.png) |
 <ul><li>Overview</li></ul> | bar  | bar | <ul><li>Architecture</li><li>[Kysy service ](https://github.com/koulutuksenpilvivayla/pilvivayla-kysy/wiki)</li></ul>
 baz | baz  | baz | 
 
