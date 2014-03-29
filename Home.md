@@ -8,8 +8,8 @@ This wiki is the main source of documentation for developers working with (or co
 
 About Pilviväylä | Project & Community | Setup Guide | Technical Documentation
 -----------------|---------------------|-------------|------------------------
-foo | foo  | foo | <ul><li>[Kysy service ](https://github.com/koulutuksenpilvivayla/pilvivayla-kysy/wiki)</li></ul>
-bar | bar  | bar | 
+foo | foo  | foo | 
+bar | bar  | bar | <ul><li>[Kysy service ](https://github.com/koulutuksenpilvivayla/pilvivayla-kysy/wiki)</li></ul>
 baz | baz  | baz | 
 
 ## Questions or need help?
