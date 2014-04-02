@@ -1,9 +1,8 @@
 * Portal
- * prod <url>
- * dev <url>
+ * prod http://pilvivayla.fi
 * Kysy
  * prod http://kysy.pilvivayla.fi
- * dev <url>
-* DBMS <url>
-* API mgmt <url>
-* Jenkins <url>
+ * dev 193.166.24.181
+* DBMS
+* API mgmt
+* Jenkins
