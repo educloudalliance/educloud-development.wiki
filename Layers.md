@@ -12,14 +12,14 @@ On this page you will find EduCloud service described as layers.
 * Portaalin RESTful API, jonka kautta
 * saa tietoja projekteista, jäsenistä, uutisista yms.
 * Datan lisenssi Avoimen datan lisenssi.
-* api.portal.pilvivayla.fi
+* pilvivayla.fi/api/v1/
 
 ## EduCloud Kysy API
 * QA alustan RESTful API, jonka kautta
 * saa tietoa kysytyistä kysyksistä ja niiden vastauksista.
 * Toteutus samaan tyyliin (mutta pythonilla) kuin http://avoindata.net/dashboard/api/v1/
 * Datan lisenssi Avoimen datan lisenssi.
-* api.qa.pilvivayla.fi
+* kysy.pilvivayla.fi/api/v1/
 
 ## EduCloud Basaar API
 * RESTful API jonka avulla
@@ -27,7 +27,7 @@ On this page you will find EduCloud service described as layers.
 * lisätä, poistaa ja muokata myytäviä sovelluksia ja palveluita.
 * kysyä tilastoja ja käyttäjätietoja
 * Datan lisenssi Avoimen datan lisenssi.
-* api.store.pilvivayla.fi
+* store.pilvivayla.fi/api/v1/
 
 # Service layer
 
