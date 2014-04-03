@@ -27,7 +27,7 @@ On this page you will find EduCloud service described as layers.
 * lisätä, poistaa ja muokata myytäviä sovelluksia ja palveluita.
 * kysyä tilastoja ja käyttäjätietoja
 * Datan lisenssi Avoimen datan lisenssi.
-* store.pilvivayla.fi/api/v1/
+* basaari.pilvivayla.fi/api/v1/
 
 # Service layer
 
