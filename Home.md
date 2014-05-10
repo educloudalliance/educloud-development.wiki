@@ -6,8 +6,8 @@ This wiki is the main source of documentation for developers working with (or co
 
 About Pilviväylä | Project & Community | Setup Guide | Technical Documentation
 -----------------|---------------------|-------------|------------------------
-![Info](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Info3.png) | ![Community](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/User%20Accounts3.png)  | ![Guide](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Control%20Panel%20alt2.png) | ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Guide3.png) |
-<ul><li>Overview</li></ul> | <ul><li>[Project organization](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Project-organization)</li></ul>  | <ul><li>Start here</li></ul> | <ul><li>Architecture</li><li>[Layers and domains](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Layers)</li><li>[Kysy service ](https://github.com/koulutuksenpilvivayla/pilvivayla-kysy/wiki)</li></ul>
+![Info](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Info3.png) | ![Community](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/User%20Accounts3.png)   |
+<ul><li>Overview</li></ul> | <ul><li>[Project organization](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Project-organization)</li></ul>  
 
 Setup Guide | Technical Documentation
 -------------|------------------------
