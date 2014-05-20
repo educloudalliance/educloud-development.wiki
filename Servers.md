@@ -6,3 +6,5 @@
 * API mgmt http://api.pilvivayla.fi
 * Jenkins 193.166.24.184
 * DB server
+
+**Note:** DB server address will be kept secret for security reasons.
