@@ -49,7 +49,7 @@ On this page you will find EduCloud service described as layers.
 
 ## EduCloud Basaar
 * Palveluiden myynti ja osto paikka verkossa.
-* Platform not selected yet
+* Platform: [Odoo](https://github.com/odoo/odoo) (OpenERP)
 * Toimii myös itsenäisenä palveluna.
 * Oma virtuaalipalvelin
 * Domain: basaar.pilvivayla.fi and store.pilvivayla.fi
