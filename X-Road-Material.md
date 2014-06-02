@@ -12,3 +12,5 @@ Public and private sector enterprises and institutions can connect their informa
 * [X-Road overview ](https://speakerdeck.com/pilvivayla/x-road-overview)
 * [X-Road regulations](https://speakerdeck.com/pilvivayla/x-road-regulations)
 * [Palveluväylä kehitysympäristö (Finnish only)](http://palveluvayla.fi)
+* [Requirements for Information Systems and Adapter
+Servers](http://x-road.ee/docs/eng/x-road_service_protocol.pdf)
