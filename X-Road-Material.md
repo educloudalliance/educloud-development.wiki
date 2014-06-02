@@ -14,3 +14,5 @@ Public and private sector enterprises and institutions can connect their informa
 * [Palveluväylä kehitysympäristö (Finnish only)](http://palveluvayla.fi)
 * [Requirements for Information Systems and Adapter
 Servers](http://x-road.ee/docs/eng/x-road_service_protocol.pdf)
+
+## SOAP and REST
