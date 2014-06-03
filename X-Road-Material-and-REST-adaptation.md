@@ -20,6 +20,19 @@ X-Road is SOAP based and rising amount of webservices are now build on top of RE
 
 Easiest approach is to package REST response (JSON) inside SOAP message. 
 
+ <SOAP-ENV:Header>
+Header content
+</SOAP-ENV:Header>
+<SOAP-ENV:Body>
+<m:service Response xmlns:m=”URI”>
+<request>REST API call here</request>
+<response>JSON response here</response>
+</m:serviceResponse>
+ </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+
+
+
 Likewise when using REST API via SOAP, the request url is wrapped with SOAP message.  
 `<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
  <SOAP-ENV:Header>
@@ -27,7 +40,7 @@ Likewise when using REST API via SOAP, the request url is wrapped with SOAP mess
  </SOAP-ENV:Header>
  <SOAP-ENV:Body>
  <m:service xmlns:m=”URI”>
- <request> Request content (REST API call here)</request>
+ <request>REST API call here</request>
  </m:service>
  </SOAP-ENV:Body>
  </SOAP-ENV:Envelope>`
