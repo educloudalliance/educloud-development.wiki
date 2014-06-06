@@ -20,8 +20,8 @@ X-Road is SOAP based and rising amount of webservices are now build on top of RE
 
 Below is paper/theory version of the adaptation. Principle is to use SOAP as container for JSON and XML response. 
 
-#### REST with JSON
-When using REST API via SOAP, the wanted API request url is in **<request>** element.  
+#### REST/SOAP with JSON
+When using REST API via SOAP, the wanted API request url is in **request** element.  
 ```xml
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
  <SOAP-ENV:Header>
