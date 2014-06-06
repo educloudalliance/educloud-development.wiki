@@ -18,7 +18,10 @@ Servers](http://x-road.ee/docs/eng/x-road_service_protocol.pdf)
 ### SOAP and REST
 X-Road is SOAP based and rising amount of webservices are now build on top of REST(ful) APIs. This raises the need to SOA adapter. This does require some extra work but at the moment there is no option. 
 
-When using REST API via SOAP, the request url is wrapped with SOAP message.  
+Below is paper/theory version of the adaptation. Principle is to use SOAP as container for JSON and XML response. 
+
+#### REST with JSON
+When using REST API via SOAP, the wanted API request url is in **<request>** element.  
 ```xml
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
  <SOAP-ENV:Header>
