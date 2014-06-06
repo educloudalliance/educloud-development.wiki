@@ -18,7 +18,12 @@ Servers](http://x-road.ee/docs/eng/x-road_service_protocol.pdf)
 ### SOAP-REST Hack
 X-Road is SOAP based and rising amount of webservices are now build on top of REST(ful) APIs. This raises the need to SOA adapter. This does require some extra work but at the moment there is no option. 
 
-Below is paper/theory version of the adaptation. Principle is to use SOAP as container for JSON and XML response. 
+Below is paper/theory version of the adaptation. Practise might raise some more issues for example in usability of API. That said, our first aim is to get data moving. Making solution pretty is the next step. 
+
+Principle is to use SOAP as container for 
+* JSON and 
+* XML response. 
+Contemporary API's are capable of producing outputs in above given formats
 
 #### REST/SOAP with JSON
 When using REST API via SOAP, the wanted API request url is in **request** element.  
@@ -47,3 +52,33 @@ In response the easiest approach is to package REST response (JSON) inside SOAP 
 </SOAP-ENV:Envelope>
 ```
 
+#### REST/SOAP with XML
+When using REST API via SOAP, the wanted API request url is in **request** element.  
+```xml
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+ <SOAP-ENV:Header>
+ Header content
+ </SOAP-ENV:Header>
+ <SOAP-ENV:Body>
+ <m:service xmlns:m=”URI”>
+ <request>REST API call here</request>
+ </m:service>
+ </SOAP-ENV:Body>
+ </SOAP-ENV:Envelope>
+```
+
+In response the easiest approach is to package REST response (XML) inside SOAP message inside **response** element without root element - just plain content in well-formed XML format. 
+```xml
+<SOAP-ENV:Header>Header content</SOAP-ENV:Header>
+<SOAP-ENV:Body>
+<m:service Response xmlns:m=”URI”>
+<request>REST API call here</request>
+<response>
+<list>
+<item>Item content</item>
+</list>
+</response>
+</m:serviceResponse>
+</SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
