@@ -37,8 +37,8 @@ In response the easiest approach is to package REST response (JSON) inside SOAP 
 <SOAP-ENV:Header>Header content</SOAP-ENV:Header>
 <SOAP-ENV:Body>
 <m:service Response xmlns:m=”URI”>
-<request><![CDATA[ REST API call here]]></request>
-<response>JSON response here</response>
+<request>REST API call here</request>
+<response><![CDATA[ JSON response here]]></response>
 </m:serviceResponse>
 </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
