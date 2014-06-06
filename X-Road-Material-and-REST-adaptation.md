@@ -35,7 +35,7 @@ When using REST API via SOAP, the wanted API request url is in **request** eleme
  </SOAP-ENV:Envelope>
 ```
 
-In response the easiest approach is to package REST response (JSON) inside SOAP message. 
+In response the easiest approach is to package REST response (JSON) inside SOAP message inside **response** element. It is most likely needed to use **CDATA** [unparsed data](http://www.w3schools.com/xml/xml_cdata.asp) wrapper around JSON content.  
 ```xml
 <SOAP-ENV:Header>Header content</SOAP-ENV:Header>
 <SOAP-ENV:Body>
