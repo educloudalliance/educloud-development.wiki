@@ -15,7 +15,7 @@ Public and private sector enterprises and institutions can connect their informa
 * [Requirements for Information Systems and Adapter
 Servers](http://x-road.ee/docs/eng/x-road_service_protocol.pdf)
 
-### SOAP and REST
+### SOAP-REST Hack
 X-Road is SOAP based and rising amount of webservices are now build on top of REST(ful) APIs. This raises the need to SOA adapter. This does require some extra work but at the moment there is no option. 
 
 Below is paper/theory version of the adaptation. Principle is to use SOAP as container for JSON and XML response. 
