@@ -32,7 +32,8 @@ Easiest approach is to package REST response (JSON) inside SOAP message.
 
 
 Likewise when using REST API via SOAP, the request url is wrapped with SOAP message.  
-```ruby<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+```xml
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
  <SOAP-ENV:Header>
  Header content
  </SOAP-ENV:Header>
