@@ -29,7 +29,8 @@ When using REST API via SOAP, the request url is wrapped with SOAP message.
  <request>REST API call here</request>
  </m:service>
  </SOAP-ENV:Body>
- </SOAP-ENV:Envelope>```
+ </SOAP-ENV:Envelope>
+```
 
 In response the easiest approach is to package REST response (JSON) inside SOAP message. 
 ```xml
@@ -40,5 +41,6 @@ In response the easiest approach is to package REST response (JSON) inside SOAP 
 <response>JSON response here</response>
 </m:serviceResponse>
 </SOAP-ENV:Body>
-</SOAP-ENV:Envelope>```
+</SOAP-ENV:Envelope>
+```
 
