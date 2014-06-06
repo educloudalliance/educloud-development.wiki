@@ -18,20 +18,7 @@ Servers](http://x-road.ee/docs/eng/x-road_service_protocol.pdf)
 ### SOAP and REST
 X-Road is SOAP based and rising amount of webservices are now build on top of REST(ful) APIs. This raises the need to SOA adapter. This does require some extra work but at the moment there is no option. 
 
-Easiest approach is to package REST response (JSON) inside SOAP message. 
-
-`<SOAP-ENV:Header>Header content</SOAP-ENV:Header>
-<SOAP-ENV:Body>
-<m:service Response xmlns:m=”URI”>
-<request>REST API call here</request>
-<response>JSON response here</response>
-</m:serviceResponse>
-</SOAP-ENV:Body>
-</SOAP-ENV:Envelope>`
-
-
-
-Likewise when using REST API via SOAP, the request url is wrapped with SOAP message.  
+When using REST API via SOAP, the request url is wrapped with SOAP message.  
 ```xml
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
  <SOAP-ENV:Header>
@@ -43,3 +30,15 @@ Likewise when using REST API via SOAP, the request url is wrapped with SOAP mess
  </m:service>
  </SOAP-ENV:Body>
  </SOAP-ENV:Envelope>```
+
+In response the easiest approach is to package REST response (JSON) inside SOAP message. 
+```xml
+<SOAP-ENV:Header>Header content</SOAP-ENV:Header>
+<SOAP-ENV:Body>
+<m:service Response xmlns:m=”URI”>
+<request><![CDATA[ REST API call here]]></request>
+<response>JSON response here</response>
+</m:serviceResponse>
+</SOAP-ENV:Body>
+</SOAP-ENV:Envelope>```
+
