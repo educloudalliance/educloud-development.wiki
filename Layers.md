@@ -55,8 +55,11 @@ On this page you will find EduCloud service described as layers.
 * Domain: basaar.pilvivayla.fi and store.pilvivayla.fi
 * API samassa palvelimessa
 
-## EduCloud License management 
+## EduCloud Product and Service License Management 
 * Select one and init service
+* Must have ready REST APIs
+* Must be open source
+* Would like to be Python based
 
 # Database layer
 * All services use same database server
