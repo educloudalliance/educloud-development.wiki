@@ -58,9 +58,11 @@ On this page you will find EduCloud service described as layers.
 ## EduCloud License
 * Product and Service License Management for items sold in Bazaar
 * Select one and init service
-* Must have ready REST APIs
+* Must have ready REST APIs for basic functions
 * Must be open source
 * Would like to be Python based
+* Domain: licenses.pilvivayla.fi
+* API in the same service (licenses.pilvivayla.fi/api)
 
 # Database layer
 * All services use same database server
