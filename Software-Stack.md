@@ -1,5 +1,8 @@
 On this page you will find EduCloud service described as layers.
 
+Below is our current (4.7.2014) Software Stack - rough picture
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-development/master/images/sw-stack-2014-07.png)
+
 # API layer
 
 ## EduCloud API management
