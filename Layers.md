@@ -64,6 +64,14 @@ On this page you will find EduCloud service described as layers.
 * Domain: licenses.pilvivayla.fi
 * API in the same service (licenses.pilvivayla.fi/api)
 
+## EduCloud Auth Profiler
+* Handles authentication and role management
+* We'll use https://simplesamlphp.org/ 
+* This sevice uses OPH opintopolku services for role management
+* This will be separate service so it can be developed independently.
+* Domain: auth.pilvivayla.fi
+* API in the same service (auth.pilvivayla.fi/api) 
+
 # Database layer
 * All services use same database server
 * Own virtual server
