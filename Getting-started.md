@@ -5,7 +5,12 @@ We use Vagrant and Ansible for setting up development environments for all servi
 * Each service and API for it are in the same server, normally "domain.xx/api/" and 
 * APIs are build on top of Django REST framework
 * API documentation and sandbox implemented via Swagger  
-* We use separate database server. 
+* We use shared database server. 
+
+## EduCloud Database server 
+How to use Vagrant script here...
+* Should get the code from Github 
+
 
 ## Basaar service and API 
 How to use Vagrant script here...
