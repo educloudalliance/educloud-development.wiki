@@ -25,6 +25,8 @@ Logic something like:
 * Should get the code from Github [repo path here]
 * Check if database server is up already, if not, suspend this process, download the database script first and run it, then continue with this one.  
 * Service available from http://localhost/basaar
+* API available from http://localhost/api
+* API docs available from http://localhost/basaar/docs
 
 ## Kysy service and API
 How to use Vagrant script here...
@@ -32,6 +34,8 @@ How to use Vagrant script here...
 * Should get the code from Github [repo path here]
 * Check if database server is up already, if not, suspend this process, download the database script first and run it, then continue with this one.  
 * Service available from http://localhost/kysy
+* API available from http://localhost/api
+* API docs available from http://localhost/basaar/docs
 
 ## Committing code
 After you have fooled around with the services and begin to implement new features in it, it's probably a good idea to get familiar with the contribution process. Read more about the process [from here](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Adding-new-feature#github-feature-workflow). 
