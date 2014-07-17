@@ -6,19 +6,32 @@ We use Vagrant and Ansible for setting up development environments for all servi
 * APIs are build on top of Django REST framework
 * API documentation and sandbox implemented via Swagger  
 * We use shared database server. 
+* Versions: Vagrant x.x,  
+* Vagrant + ansible tested on Ubuntu 12.04
 
 ## EduCloud Database server 
 How to use Vagrant script here...
-* Should get the code from Github 
+
+Logic something like:
+* Should get the code from Github [repo path here]
+* Check if database server is up already, if not start mysql and other servers needed
+* Create databases and fill with sample data, database dump in Github 
 
 
 ## Basaar service and API 
 How to use Vagrant script here...
-* Should get the code from Github 
+
+Logic something like:
+* Should get the code from Github [repo path here]
+* Check if database server is up already, if not, suspend this process, download the database script first and run it, then continue with this one.  
+* Service available from http://localhost/basaar
 
 ## Kysy service and API
 How to use Vagrant script here...
-* Should get the code from Github
+
+* Should get the code from Github [repo path here]
+* Check if database server is up already, if not, suspend this process, download the database script first and run it, then continue with this one.  
+* Service available from http://localhost/kysy
 
 ## Committing code
 After you have fooled around with the services and begin to implement new features in it, it's probably a good idea to get familiar with the contribution process. Read more about the process [from here](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Adding-new-feature#github-feature-workflow). 
