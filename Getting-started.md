@@ -7,11 +7,12 @@ We use Vagrant and Ansible for setting up development environments for all servi
 * API documentation and sandbox implemented via Swagger  
 * We use separate database server. 
 
-# Requirements
-
 ## Basaar service and API 
 How to use Vagrant script here...
 
 
 ## Kysy service and API
 How to use Vagrant script here...
+
+## Committing code
+After you have fooled around with the services and begin to implement new features in it, it's probably a good idea to get familiar with the contribution process. Read more about the process [from here](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Adding-new-feature#github-feature-workflow). 
