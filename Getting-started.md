@@ -1,5 +1,9 @@
 Here you'll find information about how to get involved and get your hands dirty. It all comes to five concepts or services which form the ground for development:
-1. **Docker**
+
+1. item
+1. item
+
+1.  **Docker**
 2. **Vagrant**
 3. **Ansible**
 4. **Github**
