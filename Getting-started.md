@@ -1,10 +1,16 @@
 Here you'll find information about how to get involved and get your hands dirty. It all comes to five concepts or services which form the ground for development:
 
-1.  **Docker**
+1. **Docker**
 2. **Vagrant**
 3. **Ansible**
 4. **Github**
 5. **Jenkins**
+
+**Docker** is an open platform for developers and sysadmins to build, ship, and run distributed applications. Consisting of Docker Engine, a portable, lightweight runtime and packaging tool, and Docker Hub, a cloud service for sharing applications and automating workflows, Docker enables apps to be quickly assembled from components and eliminates the friction between development, QA, and production environments. As a result, IT can ship faster and run the same app, unchanged, on laptops, data center VMs, and any cloud. 
+
+**Vagrant** is a tool for building complete development environments. With an easy-to-use workflow and focus on automation, Vagrant lowers development environment setup time, increases development/production parity, and makes the "works on my machine" excuse a relic of the past.
+
+**Ansible** is an open-source software platform for configuring and managing computers. It combines multi-node software deployment, ad hoc task execution, and configuration management. Additionally, Ansible prefers to be categorized as an orchestration engine. It manages nodes over SSH and does not require any additional remote software (except Python 2.4 or later) to be installed on them. Modules work over JSON and standard output and can be written in any programming language. The system uses YAML to express reusable descriptions of systems.
 
 We use Vagrant and Ansible for setting up development environments for all services separately. 
 * Each of the service uses APIs for communication. 
