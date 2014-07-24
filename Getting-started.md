@@ -1,9 +1,9 @@
 Here you'll find information about how to get involved and get your hands dirty. It all comes to five concepts or services which form the ground for development:
 1. **Docker**
-1. **Vagrant**
-1. **Ansible**
-1. **Github**
-1. **Jenkins**
+2. **Vagrant**
+3. **Ansible**
+4. **Github**
+5. **Jenkins**
 
 We use Vagrant and Ansible for setting up development environments for all services separately. 
 * Each of the service uses APIs for communication. 
