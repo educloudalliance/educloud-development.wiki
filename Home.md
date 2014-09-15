@@ -12,8 +12,7 @@ About Pilviväylä | Project & Community
 Setup Guide | Technical Documentation
 -------------|------------------------
 ![Guide](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Control%20Panel%20alt2.png) | ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Guide3.png) |
- <ul><li>Start here</li><li>[Installing services](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Installing-Pilviv%C3%A4yl%C3%A4-Services)<li></ul> | <ul><li>Architecture</li><li>[Layers and domains](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Layers)</li><li>[Kysy service ](https://github.com/koulutuksenpilvivayla/pilvivayla-kysy/wiki)</li></ul>
-
+<ul><li>Start here</li><li>[Installing services](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Installing-Pilviv%C3%A4yl%C3%A4-Services)</li><li>[EduCloud SSO](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/EduCloud-SSO)</li></ul>  | <ul><li>Architecture</li><li>[Layers and domains](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Layers)</li><li>[Kysy service ](https://github.com/koulutuksenpilvivayla/pilvivayla-kysy/wiki)</li></ul> |
 
 ## Questions or need help?
 
