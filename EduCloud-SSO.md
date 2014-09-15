@@ -1,0 +1,13 @@
+# Introduction
+
+EduCloud SSO is [SAML2](http://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) Identity Provider (IdP) for Social Media authentications (Facebook, Twitter, LinkedIn).
+EduCloud SSO will act as a IdP proxy for strong authentication methods.
+
+## How to register as Service Provider to EduCloud SSO
+
+1. Install SAML2 Service Provider (SP) to the server where your service is. The Service Provider can be any software that implements SAML2 SP. If your service is written in PHP, might be easiest to use [SimpleSAMLphp](https://simplesamlphp.org/docs/stable/simplesamlphp-install) as a Service Provider. Quite easy to setup and robust open source option for SAML2 SP is [Shibboleth 2](https://www.switch.ch/aai/docs/shibboleth/SWITCH/2.5/sp/deployment/).
+2. After successful installation, contact [EduCloud SSO administrator](mailto:ville.jyrkka-AT-samposoftware.com). Attach your Service Provider metadata to email, XML or SimpleSAMLphp flat file format, and request to join EduCloud SSO. We will provide you EduCloud SSO IdP metadata, that you need to add as a trusted IdP to your SP configuration.
+
+## Links
+* [Shibboleth SP](https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPGettingStarted)
+* [SimpleSAMLphp SP](https://simplesamlphp.org/docs/stable/simplesamlphp-sp)
