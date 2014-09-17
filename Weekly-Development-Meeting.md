@@ -8,6 +8,7 @@ EduCloud development meeting will be held online every week on Mondays. The purp
 The meeting will be open for all, but speech right is limited. Commenting takes place via chat function which available in the meeting room. Every meeting will be recorded and linked to this page (see below)
 * Every Monday at 13:00-14:00 (EEST)
 * Link to meeting room: https://connect.funet.fi/educloud
+* **Meetings will be held in Finnish**
 
 ## How to raise issues to agenda?
 Agendas are formed on kirjoitusalusta.fi platform. Empty agenda for the next meeting is established after the Monday meeting. You (just like anyone) can **suggest issues on the agenda just by adding them on the pad before Friday noon** (link to next meeting pad is below) 
