@@ -17,4 +17,4 @@ Agendas are formed on kirjoitusalusta.fi platform. Empty agenda for the next mee
 Product owner (or acting PO) will decide the **final agenda for the next meeting during Friday afternoon**. Suggestions are taken into account as much as possible, but some may not end up in the final agenda for various reasons. 
 
 ## Past meetings
-* past meeting date and link to recorded ACP session
+* link to past meeting agenda and link to recorded ACP session, example: http://kirjoitusalusta.fi/educloud-2014-09-22 | ACP session recording
