@@ -12,8 +12,7 @@ The meeting will be open for all, but speech right is limited. Commenting takes 
 ## How to raise issues to agenda?
 Agendas are formed on kirjoitusalusta.fi platform. Empty agenda for the next meeting is established after the Monday meeting. You (just like anyone) can **suggest issues on the agenda just by adding them on the pad before Friday noon** (link to next meeting pad is below) 
 * Agenda for the next meeting: http://kirjoitusalusta.fi/educloud-meeting
-
-
+Product owner (or acting PO) will decide the **final agenda for the next meeting during Friday afternoon**. Suggestions are taken into account as much as possible, but some may not end up in the final agenda for various reasons. 
 
 ## Past meetings
 * past meeting date and link to recorded ACP session
