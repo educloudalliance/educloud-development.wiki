@@ -1,7 +1,11 @@
 # Introduction
 
 EduCloud SSO is [SAML2](http://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) Identity Provider (IdP) for Social Media authentications (Facebook, Twitter, LinkedIn).
-EduCloud SSO will act as a IdP proxy for strong authentication methods.
+EduCloud SSO will act also as an IdP proxy for strong authentication methods and authentication methods provided by third-party (MePIN) or after Pilot possibly for authentication methods provided by LMS IdPs.
+
+The chart below pictures the plan for the Pilot phase.
+
+![EduCloud Pilot Authentication](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-development/master/images/educloud_pilot_auth.png "EduCloud Pilot authentication")
 
 ## How to register as Service Provider to EduCloud SSO
 
