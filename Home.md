@@ -7,7 +7,7 @@ This wiki is the main source of documentation for developers working with (or co
 About Pilviväylä | Project & Community 
 -----------------|---------------------
 ![Info](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Info3.png) | ![Community](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/User%20Accounts3.png)   |
-<ul><li>Overview</li></ul> | <ul><li>[Project organization](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Project-organization)</li></ul>  
+<ul><li>Overview</li></ul> | <ul><li>[Project organization](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Project-organization)</li><li>[Weekly Dev meeting](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Weekly-Development-Meeting)</li</ul>  
 
 Setup Guide | Technical Documentation
 -------------|------------------------
