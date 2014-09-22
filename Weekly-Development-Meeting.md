@@ -18,4 +18,3 @@ Product owner (or acting PO) will decide the **final agenda for the next meeting
 
 ## Past meetings
 * [22.9.2014 Meeting recording (ACP) ](https://connect.funet.fi/p9bbuipz6tb/) | [agenda](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/agenda-22-9-2014)
-* link to recorded ACP session, example: http://kirjoitusalusta.fi/educloud-2014-09-22 | ACP session recording
