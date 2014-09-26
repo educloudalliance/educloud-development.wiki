@@ -34,9 +34,9 @@ Role database implementation is under a work. Estimated to be in production in s
 Bazaar SP. Basaar auth.pilvivayla.fi integration udder a work. Estimated to be work on demo.pilvivayla.fi 
 on first week of October.
 
-SMC SP. Ubiikki is joinin to SSO as CMS SP. Under a work.
+CMS SP. Ubiikki is joinin to SSO as CMS SP. Under a work.
 
-MePIN SAML2 IPD. Under a work.
+MePIN SAML2 IDP. Under a work.
 
 ## Todo
 
