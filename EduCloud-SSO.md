@@ -44,7 +44,7 @@ As soon as work for Bazaar SP is done, work to integrate role database to auth.p
 
 No LMS is yet as SP. Peda.net is planning to start the work to become SP in first week of October.
 
-It will be possible to authenticate to SSO with SOME id's (Facebook, LinkedIN and Twitter), and with MePIN. Also LMS login can be used, if LMS joins SSO as idp. This can be done with [JWT](https://support.zendesk.com/entries/23675367-Setting-up-single-sign-on-with-JWT-JSON-Web-Token-). No LMS has yet started this work.
+It will be possible to authenticate to SSO with SOME id's (Facebook, LinkedIN and Twitter), and with MePIN. Also LMS login can be used, if LMS joins SSO with JWT token authentication. This can be done with [JWT](https://support.zendesk.com/entries/23675367-Setting-up-single-sign-on-with-JWT-JSON-Web-Token-). No LMS has yet started this work.
 
 
 
