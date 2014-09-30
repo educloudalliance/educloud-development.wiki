@@ -18,7 +18,7 @@ The chart below pictures the plan for the Pilot phase.
 
 3. The last step is to integrate the session management to your application, the work amount depends on the platform your service is using. There might be ready to go plugins, or you might have to implement the integration by yourself
 
-# Status 26-September-2014
+# Status 30-September-2014
 
 ![EduCloud Pilot Authentication](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-development/master/images/educloud_pilot_auth_status.png "EduCloud Pilot authentication")
 
@@ -38,11 +38,12 @@ CMS SP. Ubiikki is joinin to SSO as CMS SP. Under a work.
 
 MePIN SAML2 IDP. Under a work.
 
+LMS saml2 SP work started by peda.net and Dream School.
+
+
 ## Todo
 
 As soon as work for Bazaar SP is done, work to integrate role database to auth.pilvivayla.fi shall be started.
-
-No LMS is yet as SP. Peda.net is planning to start the work to become SP in first week of October.
 
 It will be possible to authenticate to SSO with SOME id's (Facebook, LinkedIN and Twitter), and with MePIN. Also LMS login can be used, if LMS joins SSO with [JWT token authentication](https://support.zendesk.com/entries/23675367-Setting-up-single-sign-on-with-JWT-JSON-Web-Token-). No LMS has yet started this work.
 
