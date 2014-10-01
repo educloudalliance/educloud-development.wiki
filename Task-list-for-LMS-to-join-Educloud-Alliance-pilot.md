@@ -1,4 +1,4 @@
-## Single Sing On
+## Single Sign On
 
 Login to LMS has to go through auth.pilvivayla.fi. Only one login needed from user.
 
