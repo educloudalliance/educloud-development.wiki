@@ -11,7 +11,7 @@ The chart below pictures the plan for the Pilot phase.
 
 1. Install SAML2 Service Provider (SP) to the server where your service is. The Service Provider can be any software that implements SAML2 SP. If your service is written in PHP, might be easiest to use [SimpleSAMLphp](https://simplesamlphp.org/docs/stable/simplesamlphp-install) as a Service Provider. Quite easy to setup and robust open source option for SAML2 SP is [Shibboleth 2](https://www.switch.ch/aai/docs/shibboleth/SWITCH/2.5/sp/deployment/).
 
-2. After successful installation, contact [EduCloud SSO administrator](mailto:ville.jyrkka-AT-samposoftware.com).
+2. After successful installation, contact [EduCloud SSO administrator](mailto:ville.jyrkka-AT-samposoftware.com?subject=Request to join EduCloud SSO&cc=vesa.harkonen-AT-samposoftware.com).
  * Subject: "Request to join EduCloud SSO"
  * Attach your Service Provider metadata to email (XML or SimpleSAMLphp flat file format) OR give a link where to get the metadata
  * In the reply we will provide you EduCloud SSO IdP metadata, that you need to add as a trusted IdP to your SP configuration.
