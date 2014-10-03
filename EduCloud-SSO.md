@@ -18,7 +18,7 @@ The chart below pictures the plan for the Pilot phase.
 
 3. The last step is to integrate the session management to your application, the work amount depends on the platform your service is using. There might be ready to go plugins, or you might have to implement the integration by yourself
 
-# Status 30-September-2014
+# Status 3-October-2014
 
 ![EduCloud Pilot Authentication](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-development/master/images/educloud_pilot_auth_status.png "EduCloud Pilot authentication")
 
@@ -34,12 +34,11 @@ Role database implementation is under a work. Estimated to be in production in s
 Bazaar SP. Basaar auth.pilvivayla.fi integration udder a work. Estimated to be work on demo.pilvivayla.fi 
 on first week of October.
 
-CMS SP. Ubiikki is joinin to SSO as CMS SP. Under a work.
+CMS SP. Joining request received from Ubiikki as first CMS. EduCloud SSO IdP metadata delivered.
 
 MePIN SAML2 IDP. Under a work.
 
-LMS saml2 SP work started by peda.net and Dream School.
-
+LMS saml2 SP. Joining request received from Peda.net, Fronter and Haltu(Unelmakoulu). EduCloud SSO IdP metadata delivered.
 
 ## Todo
 
