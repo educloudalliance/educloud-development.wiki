@@ -31,8 +31,7 @@ Facebook, Twitter and LinkedIN logins are in use already.
 
 Role database implementation is under a work. Estimated to be in production in second week of October.
 
-Bazaar SP. Basaar auth.pilvivayla.fi integration udder a work. Estimated to be work on demo.pilvivayla.fi 
-on first week of October.
+Bazaar SP. Basaar auth.pilvivayla.fi integration under a work. Bazaar SP is still waiting for role database, and additional SAML attributes. Can not say it's done yet.
 
 CMS SP. Joining request received from Ubiikki as first CMS. EduCloud SSO IdP metadata delivered.
 
@@ -40,9 +39,9 @@ MePIN SAML2 IDP. Under a work.
 
 LMS saml2 SP. Joining request received from Peda.net, Fronter and Haltu(Unelmakoulu). EduCloud SSO IdP metadata delivered.
 
-## Todo
+Link from SimpleSAMLphp to role database is now in a state of proof of concept. As soon as role database is ready enough to have the needed fields this shall be done.
 
-As soon as work for Bazaar SP is done, work to integrate role database to auth.pilvivayla.fi shall be started.
+## Todo
 
 It will be possible to authenticate to SSO with SOME id's (Facebook, LinkedIN and Twitter), and with MePIN. Also LMS login can be used, if LMS joins SSO with [JWT token authentication](https://support.zendesk.com/entries/23675367-Setting-up-single-sign-on-with-JWT-JSON-Web-Token-). No LMS has yet started this work.
 
