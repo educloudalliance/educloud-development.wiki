@@ -18,7 +18,7 @@ The chart below pictures the plan for the Pilot phase.
 
 3. The last step is to integrate the session management to your application, the work amount depends on the platform your service is using. There might be ready to go plugins, or you might have to implement the integration by yourself
 
-# Status 3-October-2014
+# Status 9-October-2014
 
 ![EduCloud Pilot Authentication](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-development/master/images/educloud_pilot_auth_status.png "EduCloud Pilot authentication")
 
