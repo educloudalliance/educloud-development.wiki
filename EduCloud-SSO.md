@@ -47,12 +47,18 @@ It will be possible to authenticate to SSO with SOME id's (Facebook, LinkedIN an
 
 
 
-## Links
+# Links
 * [Shibboleth SP](https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPGettingStarted)
 * [SimpleSAMLphp SP](https://simplesamlphp.org/docs/stable/simplesamlphp-sp)
 
-### JWT
+## JWT
   * [jwt.io](http://jwt.io/) - homepage
   * [IETF JWT draft specification](https://tools.ietf.org/html/draft-ietf-oauth-json-web-token-27)
-  * [Using JWT with Node.js](http://www.sitepoint.com/using-json-web-tokens-node-js/)
+
+### JWT + Django
+  * [Django REST framework JWT](https://github.com/GetBlimp/django-rest-framework-jwt)
+  * [JWT authentication with Django and Angular](http://jamesbrewer.io/2014/09/22/json-web-token-authentication-part-one/)
+
+### JWT + Node.js
   * [Node.js JWT Simple](https://github.com/hokaccha/node-jwt-simple)
+  * [Using JWT with Node.js](http://www.sitepoint.com/using-json-web-tokens-node-js/)
