@@ -50,3 +50,8 @@ It will be possible to authenticate to SSO with SOME id's (Facebook, LinkedIN an
 ## Links
 * [Shibboleth SP](https://wiki.shibboleth.net/confluence/display/SHIB2/NativeSPGettingStarted)
 * [SimpleSAMLphp SP](https://simplesamlphp.org/docs/stable/simplesamlphp-sp)
+
+### JWT
+  * [jwt.io](http://jwt.io/) - homepage
+  * [IETF JWT draft specification](https://tools.ietf.org/html/draft-ietf-oauth-json-web-token-27)
+  * [Using JWT with Node.js](http://www.sitepoint.com/using-json-web-tokens-node-js/)
