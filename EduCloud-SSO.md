@@ -55,3 +55,4 @@ It will be possible to authenticate to SSO with SOME id's (Facebook, LinkedIN an
   * [jwt.io](http://jwt.io/) - homepage
   * [IETF JWT draft specification](https://tools.ietf.org/html/draft-ietf-oauth-json-web-token-27)
   * [Using JWT with Node.js](http://www.sitepoint.com/using-json-web-tokens-node-js/)
+  * [Node.js JWT Simple](https://github.com/hokaccha/node-jwt-simple)
