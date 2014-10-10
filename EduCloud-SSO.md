@@ -54,6 +54,7 @@ It will be possible to authenticate to SSO with SOME id's (Facebook, LinkedIN an
 ## JWT
   * [jwt.io](http://jwt.io/) - homepage
   * [IETF JWT draft specification](https://tools.ietf.org/html/draft-ietf-oauth-json-web-token-27)
+  * [Auth with JWT](http://jpadilla.com/post/73791304724/auth-with-json-web-tokens)
 
 ### JWT + Django
   * [Django REST framework JWT](https://github.com/GetBlimp/django-rest-framework-jwt)
