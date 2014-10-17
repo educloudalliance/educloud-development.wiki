@@ -14,8 +14,8 @@ LMS will pick purchases with own API, which returns list of items teacher has pu
 
 LMS should provide link to bazaar. (At the moment demo.pilvivayla.fi)
 
-## JWT Token authentication for SSO
+## Authentication for SSO 
 
 Educloud's [SSO](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/EduCloud-SSO) allows to login with Facebook, Twitter, LinkedIN or with MePIN. Since there are small children in the pilot who can't have social media accounts, we children needs to be identified in other way. MePIN is one option with USB token, but since there are so many pilot schools, MePIN usb token can't be offered to everyone.
 
-One option is to log in with LMS user IDs. LMS would provide sign on for SSO with [JWT](https://support.zendesk.com/entries/23675367-Setting-up-single-sign-on-with-JWT-JSON-Web-Token-).
+One option is to log in with LMS user IDs. This could be done with own IDP or with OAuth or OpenID.
