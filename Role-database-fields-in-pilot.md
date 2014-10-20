@@ -13,10 +13,27 @@
 <th>Role</th><th>Mandatory</th>
 </tr>
 <tr>
-<th>Calling name</th><th>Mandatory</th>
+<th>First name</th><th>Mandatory</th>
 </tr>
 <tr>
-<th>LMS id</th><th>Optional</th>
+<th>Last name</th><th>Mandatory</th>
+</tr>
+<tr>
+<th>peda.net id</th><th>Optional</th>
+</tr>
+<tr>
+<th>Dream id</th><th>Optional</th>
+</tr>
+<tr>
+<th>Fronter id</th><th>Optional</th>
+</tr>
+<tr>
+<tr>
+<th>It'sLearning id</th><th>Optional</th>
+</tr>
+<tr>
+<tr>
+<th>Moodle id</th><th>Optional</th>
 </tr>
 <tr>
 <th>Facebook id</th><th>Optional</th>
