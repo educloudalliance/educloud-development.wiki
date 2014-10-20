@@ -43,6 +43,11 @@ Link from SimpleSAMLphp to role database is now in a state of proof of concept. 
 
 LMS login. Dream school is working with IDP. Peda.net is working with OAuth.
 
+### simpleSAMLphp - integrating via JWT, OpenID, OAuth, etc.
+There are several open discussions requesting specific details about how to integrate simpleSAMLphp with authentication standards, protocols, etc:
+* [JWT](https://groups.google.com/forum/#!topic/simplesamlphp/N5hLo_Rwb0A)
+* [OpenID](https://groups.google.com/forum/#!topic/simplesamlphp/j28MndGmlls)
+* [OAuth](https://groups.google.com/forum/#!topic/simplesamlphp/6Yo7fkEoHGA)
 
 
 ## Todo
