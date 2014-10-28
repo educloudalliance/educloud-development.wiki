@@ -18,7 +18,7 @@ The chart below pictures the plan for the Pilot phase.
 
 3. The last step is to integrate the session management to your application, the work amount depends on the platform your service is using. There might be ready to go plugins, or you might have to implement the integration by yourself
 
-# Status 24-October-2014
+# Status 28-October-2014
 
 ![EduCloud Pilot Authentication](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-development/master/images/educloud_pilot_auth_status.png "EduCloud Pilot authentication")
 
@@ -27,21 +27,23 @@ SimpleSAMLphp is running on auth.pilvivayla.fi.
 
 Facebook, Twitter and LinkedIN logins are in use already.
 
+Role database is in production. 
+
+Bazaar SP. 
+
+CSM SP. Ubiikki's SP is done and in production.
+
+LMS saml2 SP. Dream School and peda.net are done.
+
+Role database is working, and in production.
+
 ##Under a work
-
-Role database in in production, and under testing still. 
-
-Bazaar SP. Basaar auth.pilvivayla.fi integration under a work. Bazaar SP is still waiting for role database, and additional SAML attributes. Can not say it's done yet.
-
-CMS SP. Joining request received from Ubiikki as first CMS. EduCloud SSO IdP metadata delivered.
 
 MePIN SAML2 IDP. Under a testing.
 
-LMS saml2 SP. Joining request received from Peda.net, Fronter and Haltu(Unelmakoulu). EduCloud SSO IdP metadata delivered.
-
-Link from SimpleSAMLphp to role database is now in a state of proof of concept. As soon as role database is ready enough to have the needed fields this shall be done.
-
 LMS login. Dream school is working with IDP. Peda.net is working with OAuth.
+
+Plenty of school informations still missing from role database.
 
 ### simpleSAMLphp - integrating via JWT, OpenID, OAuth, etc.
 There are several open discussions requesting specific details about how to integrate simpleSAMLphp with authentication standards, protocols, etc:
