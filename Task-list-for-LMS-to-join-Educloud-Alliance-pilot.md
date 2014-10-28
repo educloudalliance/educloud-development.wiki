@@ -18,4 +18,4 @@ LMS should provide link to bazaar. (At the moment demo.pilvivayla.fi)
 
 Educloud's [SSO](https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/EduCloud-SSO) allows to login with Facebook, Twitter, LinkedIN or with MePIN. Since there are small children in the pilot who can't have social media accounts, we children needs to be identified in other way. MePIN is one option with USB token, but since there are so many pilot schools, MePIN usb token can't be offered to everyone.
 
-One option is to log in with LMS user IDs. This could be done with own IDP or with OAuth or OpenID.
+One option is to log in with LMS user IDs. At the moment JWT is under a work with pedal.net and Dream School is preparing on SAML2 IDP.
