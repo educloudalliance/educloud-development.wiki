@@ -1,5 +1,3 @@
-![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB-devel.png)
-
 This wiki is the main source of documentation for developers working with (or contributing to) the Pilviväylä project. If this is your first time hearing about Pilviväylä, we recommend starting with the Pilviväylä website. 
 
 ## Quick navigation
