@@ -1,4 +1,4 @@
-This wiki is the main source of documentation for developers working with (or contributing to) the Pilviväylä project. If this is your first time hearing about Pilviväylä, we recommend starting with the Pilviväylä website. 
+This wiki is the main source of documentation for developers working with (or contributing to) the Educloud. If this is your first time hearing about EduCloud, we recommend starting with the portal. 
 
 ## Quick navigation
 
