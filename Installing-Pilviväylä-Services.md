@@ -3,7 +3,6 @@ This page provides information about installing Pilviväylä service. The servic
 1. Portal
 1. Kysy service
 1. Basaar
-1. API manager
 
 ## Installation methods
 Intention is to make installation as simple as possible. That is achieved with using provisioning services such Ansible, Chef and alike. The project will most likely not have time to setup working cookbooks for provisioning but asks for community contributions on those. We will provide manual from scratch installation instructions which in turn can be used in developing cookbooks. 
