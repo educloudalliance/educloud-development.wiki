@@ -28,5 +28,3 @@ The following packages are optional:
 
 Note: The oauth2 Python package is badly misnamed, and actually provides OAuth 1.0a support. Also note that packages required for both OAuth 1.0a, and OAuth 2.0 are not yet Python 3 compatible.
 
-# API Documentation and sandbox
-WE use Swagger. How to use it in development written here....
