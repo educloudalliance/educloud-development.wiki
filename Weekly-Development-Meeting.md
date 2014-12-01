@@ -17,7 +17,7 @@ Agendas are formed on kirjoitusalusta.fi platform. Empty agenda for the next mee
 Product owner (or acting PO) will decide the **final agenda for the next meeting during Friday afternoon**. Suggestions are taken into account as much as possible, but some may not end up in the final agenda for various reasons. 
 
 ## Past meetings
-* [1.12.2014 Meeting recording (ACP)]() | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-1-12-2014)
+* [1.12.2014 Meeting recording (ACP)](https://connect.funet.fi/p5h330zxmay/) | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-1-12-2014)
 * [24.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p8qrppvjb7y/) | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-24-11-2014)
 * [17.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p1uaareicn7/) | [agenda](https://github.com/koulutuksenpilvivayla/educloud-development/wiki/agenda-17-11-2014)
 * 10.11.2014 Meeting recording cancelled due to lack of participation. 
