@@ -18,7 +18,7 @@ Product owner (or acting PO) will decide the **final agenda for the next meeting
 
 ## Past meetings
 * [1.12.2014 Meeting recording (ACP)]() | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-1-12-2014)
-* [24.11.2014 Meeting recording (ACP)]() | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-24-11-2014)
+* [24.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p8qrppvjb7y/) | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-24-11-2014)
 * [17.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p1uaareicn7/) | [agenda](https://github.com/koulutuksenpilvivayla/educloud-development/wiki/agenda-17-11-2014)
 * 10.11.2014 Meeting recording cancelled due to lack of participation. 
 * [3.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p2g9h5txa8h/) | [agenda](https://github.com/koulutuksenpilvivayla/educloud-development/wiki/agenda-3-11-2014)
