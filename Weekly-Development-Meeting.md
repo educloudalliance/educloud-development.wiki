@@ -13,6 +13,7 @@ The meeting will be open for all, but speech right is limited. Commenting takes 
 ## What's in the agenda?
 Different EduCloud development related projects give status updates, max 10 minutes each. At the end time for questions. Known teams: 
 * Identification and role management 
+* Quality Assurance / CI 
 * Demola Get Inspired
 * Demola Bazaar Views
 
