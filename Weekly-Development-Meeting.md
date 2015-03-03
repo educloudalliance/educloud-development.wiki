@@ -19,6 +19,7 @@ Different EduCloud development related projects give status updates, max 10 minu
 
 ## Past meetings
 * [3.3.2015 Meeting recording in Finnish] (https://connect.funet.fi/p82b7lluudl/)
+** [related Authentication SSO status presentation:] (https://speakerdeck.com/educloudalliance/educloud-auth-sso-status)
 * [1.12.2014 Meeting recording (ACP)](https://connect.funet.fi/p5h330zxmay/) | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-1-12-2014)
 * [24.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p8qrppvjb7y/) | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-24-11-2014)
 * [17.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p1uaareicn7/) | [agenda](https://github.com/koulutuksenpilvivayla/educloud-development/wiki/agenda-17-11-2014)
