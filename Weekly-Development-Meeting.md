@@ -10,13 +10,14 @@ The meeting will be open for all, but speech right is limited. Commenting takes 
 * Link to meeting room: https://connect.funet.fi/educloud
 * **Meetings will be held in Finnish**
 
-## How to raise issues to agenda?
-Agendas are formed on kirjoitusalusta.fi platform. Empty agenda for the next meeting is established after the Monday meeting. You (just like anyone) can **suggest issues on the agenda just by adding them on the pad before Friday noon** (link to next meeting pad is below) 
-* Agenda for the next meeting: http://kirjoitusalusta.fi/educloud-meeting
-
-Product owner (or acting PO) will decide the **final agenda for the next meeting during Friday afternoon**. Suggestions are taken into account as much as possible, but some may not end up in the final agenda for various reasons. 
+## What's in the agenda?
+Different EduCloud development related projects give status updates, max 10 minutes each. At the end time for questions:
+* Identification and role management 
+* Demola Get Inspired
+* Demola Bazaar Views
 
 ## Past meetings
+* 3.3.2015 Meeting recording
 * [1.12.2014 Meeting recording (ACP)](https://connect.funet.fi/p5h330zxmay/) | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-1-12-2014)
 * [24.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p8qrppvjb7y/) | [agenda](https://github.com/educloudalliance/educloud-development/wiki/agenda-24-11-2014)
 * [17.11.2014 Meeting recording (ACP)](https://connect.funet.fi/p1uaareicn7/) | [agenda](https://github.com/koulutuksenpilvivayla/educloud-development/wiki/agenda-17-11-2014)
