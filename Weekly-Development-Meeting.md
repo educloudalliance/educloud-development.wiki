@@ -11,7 +11,7 @@ The meeting will be open for all, but speech right is limited. Commenting takes 
 * **Meetings will be held in Finnish**
 
 ## What's in the agenda?
-Different EduCloud development related projects give status updates, max 10 minutes each. At the end time for questions:
+Different EduCloud development related projects give status updates, max 10 minutes each. At the end time for questions. Known teams: 
 * Identification and role management 
 * Demola Get Inspired
 * Demola Bazaar Views
