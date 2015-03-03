@@ -19,7 +19,7 @@ Different EduCloud development related projects give status updates, max 10 minu
 
 ## Past meetings
 <ul> 
-<li>[3.3.2015 Meeting recording in Finnish] (https://connect.funet.fi/p82b7lluudl/)</li>
+<li><a href="https://connect.funet.fi/p82b7lluudl/">3.3.2015 Meeting recording in Finnish</a></li>
 <ul>
 <li>[related Authentication SSO status presentation:] (https://speakerdeck.com/educloudalliance/educloud-auth-sso-status)</li>
 </ul>
