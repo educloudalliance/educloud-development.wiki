@@ -1,4 +1,4 @@
-EduCloud development meeting will be held online every week on Mondays. The purpose of this meeting is:
+EduCloud development meeting will be held online every week on Tuesdays. The purpose of this meeting is:
 * enable fluent information flow among involved parties
 * share information about status of tasks (https://trello.com/b/TRC5bgJG/educloud)
 * enable opportunities to comment on development plans and schedules
