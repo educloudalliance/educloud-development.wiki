@@ -22,6 +22,9 @@ Different EduCloud development related projects give status updates, max 10 minu
 <li>
 <a href="https://connect.funet.fi/p1jnh0h21nf/">31.3.2015 Meeting recording in English/Finnish</a>
 </li>
+<ul><li>
+<a href="https://drive.google.com/folderview?id=0B5aMU7MKwSMifmt0Nk9xMTd0TS1zTWVUUl9jRnFlZm14VmlVckF1V0RZRkZxWE1uaWhXQWM&usp=sharing">EduCloud Bazaar Interfaces documents</a>
+</li></ul>
 <li><a href="https://connect.funet.fi/p81lotns155/">24.3.2015 Meeting recording in English/Finnish</a></li>
 <li><a href="https://connect.funet.fi/p63f0vj3c96/">17.3.2015 Meeting recording in Finnish</a></li>
 <ul>
