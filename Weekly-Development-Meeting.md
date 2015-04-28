@@ -23,9 +23,11 @@ Different EduCloud development related projects give status updates, max 10 minu
 <a href="https://connect.funet.fi/p27egegvws3/">28.4.2015 Meeting recording in English/Finnish</a>
 </li>
 <li>
+<a href="https://connect.funet.fi/p9eip5uktx7/">21.4.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
 <a href="https://connect.funet.fi/p8rtzyq0xmi/">14.4.2015 Meeting recording in English/Finnish</a>
 </li>
-
 <li>
 <a href="https://connect.funet.fi/p2u35l21i6c/">7.4.2015 Meeting recording in English/Finnish</a>
 </li>
