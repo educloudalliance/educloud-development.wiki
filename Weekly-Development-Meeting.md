@@ -18,7 +18,19 @@ Different EduCloud development related projects give status updates, max 10 minu
 * Demola Bazaar Views
 
 ## Past meetings
-<ul> 
+<ul>
+<li>
+<a href="https://connect.funet.fi/p8zzi1ec14l/">26.5.2015 Meeting recording in English/Finnish</a>
+</li> 
+<li>
+<a href="https://connect.funet.fi/p2z1t47kyg8/">19.5.2015 Meeting recording in English/Finnish</a>
+</li> 
+<li>
+<a href="https://connect.funet.fi/p7pwkuug8uu/">12.5.2015 Meeting recording in English/Finnish</a>
+</li> 
+<li>
+<a href="https://connect.funet.fi/p4tc3q2bqgm/">5.5.2015 Meeting recording in English/Finnish</a>
+</li> 
 <li>
 <a href="https://connect.funet.fi/p27egegvws3/">28.4.2015 Meeting recording in English/Finnish</a>
 </li>
