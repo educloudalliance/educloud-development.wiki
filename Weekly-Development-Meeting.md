@@ -20,6 +20,54 @@ Different EduCloud development related projects give status updates, max 10 minu
 ## Past meetings
 <ul>
 <li>
+<a href="https://connect.funet.fi/p8ke0u6x228/">29.12.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p8x5f0bz0gz/">22.12.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p2lkwa0ermz/">15.12.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p7itd3ojpbl/">8.12.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p9az3cka289/">1.12.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p1nwlv5ouxg/">24.11.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p433sp6dpmu/">17.11.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p15tsrzq6i7/">10.11.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p7cfnzl4lmc/">3.11.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p879v8515lf/">27.10.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p6k2sharcig/">20.10.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p1x4e2a97f5/">13.10.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p3eaj3uptg9/">6.10.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p9osrnccbm3/">29.9.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p2pu0xd1c3v/">15.9.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
+<a href="https://connect.funet.fi/p8kqs5aw0ae/">8.9.2015 Meeting recording in English/Finnish</a>
+</li>
+<li>
 <a href="https://connect.funet.fi/p6x6y09vzao/">1.9.2015 Meeting recording in English/Finnish</a>
 </li>
 <li>
