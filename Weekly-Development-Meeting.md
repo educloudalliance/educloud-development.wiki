@@ -18,6 +18,10 @@ Different EduCloud development related projects give status updates, max 10 minu
 * Demola Bazaar Views
 
 ## Past meetings
+
+List of meetings can be found on page http://press.educloudalliance.org/tyoryhmat/
+You can edit the page in https://github.com/educloudalliance/educloudalliance.github.io/blob/master/tyoryhmat.html
+
 <ul>
 <li>
 <a href="https://connect.funet.fi/p8ke0u6x228/">29.12.2015 Meeting recording in English/Finnish</a>
